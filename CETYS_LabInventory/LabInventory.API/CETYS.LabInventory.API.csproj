@@ -15,6 +15,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\CETYS.LabInventory.Application\CETYS.LabInventory.Application.csproj" />
+    <ProjectReference Include="..\CETYS.LabInventory.Domain\CETYS.LabInventory.Domain.csproj" />
+    <ProjectReference Include="..\CETYS.LabInventory.Infrastructure\CETYS.LabInventory.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

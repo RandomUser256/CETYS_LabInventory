@@ -703,6 +703,29 @@
         "build": {
           "buildTransitive/net8.0/_._": {}
         }
+      },
+      "CETYS.LabInventory.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "CETYS.LabInventory.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/CETYS.LabInventory.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CETYS.LabInventory.Application.dll": {}
+        }
+      },
+      "CETYS.LabInventory.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "compile": {
+          "bin/placeholder/CETYS.LabInventory.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CETYS.LabInventory.Domain.dll": {}
+        }
       }
     }
   },
@@ -1587,10 +1610,22 @@
         "system.composition.typedparts.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "CETYS.LabInventory.Application/1.0.0": {
+      "type": "project",
+      "path": "../CETYS.LabInventory.Application/CETYS.LabInventory.Application.csproj",
+      "msbuildProject": "../CETYS.LabInventory.Application/CETYS.LabInventory.Application.csproj"
+    },
+    "CETYS.LabInventory.Domain/1.0.0": {
+      "type": "project",
+      "path": "../CETYS.LabInventory.Domain/CETYS.LabInventory.Domain.csproj",
+      "msbuildProject": "../CETYS.LabInventory.Domain/CETYS.LabInventory.Domain.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net11.0": [
+      "CETYS.LabInventory.Application >= 1.0.0",
+      "CETYS.LabInventory.Domain >= 1.0.0",
       "Microsoft.EntityFrameworkCore.Design >= 11.0.1",
       "Npgsql.EntityFrameworkCore.PostgreSQL >= 11.0.0"
     ]
@@ -1627,7 +1662,14 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Application\\CETYS.LabInventory.Application.csproj": {
+              "projectPath": "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Application\\CETYS.LabInventory.Application.csproj"
+            },
+            "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Domain\\CETYS.LabInventory.Domain.csproj": {
+              "projectPath": "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Domain\\CETYS.LabInventory.Domain.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CETYS.LabInventory.Application\CETYS.LabInventory.Application.csproj" />
+    <ProjectReference Include="..\CETYS.LabInventory.Domain\CETYS.LabInventory.Domain.csproj" />
+    <ProjectReference Include="..\CETYS.LabInventory.Infrastructure\CETYS.LabInventory.Infrastructure.csproj" />
+    <ProjectReference Include="..\CETYS.LabInventory.Jobs\CETYS.LabInventory.Jobs.csproj" />
+    <ProjectReference Include="..\CETYS.LabInventory.Worker\CETYS.LabInventory.Worker.csproj" />
+    <ProjectReference Include="..\LabInventory.API\CETYS.LabInventory.API.csproj" />
+  </ItemGroup>
+
+</Project>

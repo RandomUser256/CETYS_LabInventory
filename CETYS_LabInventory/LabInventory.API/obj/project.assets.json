@@ -24,6 +24,58 @@
           "build/Microsoft.AspNetCore.OpenApi.targets": {}
         }
       },
+      "Microsoft.EntityFrameworkCore/11.0.0": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Abstractions": "[11.0.0, 12.0.0-a)",
+          "Microsoft.EntityFrameworkCore.Analyzers": "[11.0.0, 12.0.0-a)"
+        },
+        "compile": {
+          "lib/net11.0/Microsoft.EntityFrameworkCore.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.EntityFrameworkCore.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net11.0/Microsoft.EntityFrameworkCore.props": {}
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Abstractions/11.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Analyzers/11.0.0": {
+        "type": "package"
+      },
+      "Microsoft.EntityFrameworkCore.Relational/11.0.0": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "[11.0.0, 12.0.0-a)"
+        },
+        "compile": {
+          "lib/net11.0/Microsoft.EntityFrameworkCore.Relational.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.EntityFrameworkCore.Relational.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.OpenApi/3.11.0": {
         "type": "package",
         "compile": {
@@ -44,14 +96,73 @@
           "build/Microsoft.VisualStudio.Azure.Containers.Tools.Targets.targets": {}
         }
       },
+      "Npgsql/11.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Npgsql.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Npgsql.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Npgsql.EntityFrameworkCore.PostgreSQL/11.0.0": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "[11.0.0, 12.0.0)",
+          "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, 12.0.0)",
+          "Npgsql": "11.0.0"
+        },
+        "compile": {
+          "lib/net11.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net11.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "CETYS.LabInventory.Application/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "CETYS.LabInventory.Domain": "1.0.0"
+        },
         "compile": {
           "bin/placeholder/CETYS.LabInventory.Application.dll": {}
         },
         "runtime": {
           "bin/placeholder/CETYS.LabInventory.Application.dll": {}
+        }
+      },
+      "CETYS.LabInventory.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "compile": {
+          "bin/placeholder/CETYS.LabInventory.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CETYS.LabInventory.Domain.dll": {}
+        }
+      },
+      "CETYS.LabInventory.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "CETYS.LabInventory.Application": "1.0.0",
+          "CETYS.LabInventory.Domain": "1.0.0",
+          "Npgsql.EntityFrameworkCore.PostgreSQL": "11.0.0"
+        },
+        "compile": {
+          "bin/placeholder/CETYS.LabInventory.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CETYS.LabInventory.Infrastructure.dll": {}
         }
       }
     }
@@ -73,6 +184,66 @@
         "lib/net11.0/Microsoft.AspNetCore.OpenApi.xml",
         "microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512",
         "microsoft.aspnetcore.openapi.nuspec"
+      ]
+    },
+    "Microsoft.EntityFrameworkCore/11.0.0": {
+      "sha512": "1zGKYhZMHG9gIfC89cC2QKM6DpNotDglm+UzYEV9dAWyLwJI8kLx+yfjAQVpC83iUzvr9y+1HJ0HZ8cOaosBXA==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore/11.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "README.md",
+        "buildTransitive/net11.0/Microsoft.EntityFrameworkCore.props",
+        "lib/net11.0/Microsoft.EntityFrameworkCore.dll",
+        "lib/net11.0/Microsoft.EntityFrameworkCore.xml",
+        "microsoft.entityframeworkcore.11.0.0.nupkg.sha512",
+        "microsoft.entityframeworkcore.nuspec"
+      ]
+    },
+    "Microsoft.EntityFrameworkCore.Abstractions/11.0.0": {
+      "sha512": "iL0D3Dohk6bNYIHSM3VhvDXrJ+WXs7yMBVv+4L1ozxbsDmohG0T3ogd0mLgWBofu49BHGOgfFKgSGLsOirsjoQ==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore.abstractions/11.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "README.md",
+        "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll",
+        "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.xml",
+        "microsoft.entityframeworkcore.abstractions.11.0.0.nupkg.sha512",
+        "microsoft.entityframeworkcore.abstractions.nuspec"
+      ]
+    },
+    "Microsoft.EntityFrameworkCore.Analyzers/11.0.0": {
+      "sha512": "R7QxcmtQLP5np732En6eyzv2DjKevbrRxUUY9jPRQwuLzOSbyDowE5l0KyqdEEySvdHbrdRILg99FlaJTwcPbQ==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore.analyzers/11.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "README.md",
+        "analyzers/dotnet/cs/Microsoft.EntityFrameworkCore.Analyzers.dll",
+        "microsoft.entityframeworkcore.analyzers.11.0.0.nupkg.sha512",
+        "microsoft.entityframeworkcore.analyzers.nuspec"
+      ]
+    },
+    "Microsoft.EntityFrameworkCore.Relational/11.0.0": {
+      "sha512": "yGS+J269mYUl8V17rHWaeFDySoUnGdiugIzszlNZr0F2+JirFatQyw2s2He92wyYIuy/Y3Yv3QLdq/HdTSj7cA==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore.relational/11.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "README.md",
+        "lib/net11.0/Microsoft.EntityFrameworkCore.Relational.dll",
+        "lib/net11.0/Microsoft.EntityFrameworkCore.Relational.xml",
+        "microsoft.entityframeworkcore.relational.11.0.0.nupkg.sha512",
+        "microsoft.entityframeworkcore.relational.nuspec"
       ]
     },
     "Microsoft.OpenApi/3.11.0": {
@@ -173,15 +344,57 @@
         "tools/zh-Hant/Microsoft.VisualStudio.Containers.Tools.Tasks.resources.dll"
       ]
     },
+    "Npgsql/11.0.0": {
+      "sha512": "ozQ8GJcEAiW6XSKz2RUpdJDvM4l380BdHx/MRB7QJHL2cTH/0js7f/cisCaYMrZvVUj4/HIW80UjXxI+ikQQzQ==",
+      "type": "package",
+      "path": "npgsql/11.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net10.0/Npgsql.dll",
+        "lib/net10.0/Npgsql.xml",
+        "npgsql.11.0.0.nupkg.sha512",
+        "npgsql.nuspec",
+        "postgresql.png"
+      ]
+    },
+    "Npgsql.EntityFrameworkCore.PostgreSQL/11.0.0": {
+      "sha512": "qis2Q6aRq8AeHhDBqrXialkhpvCS3PgRk3pZFqE4bDFpXa0wFD51pGK95g/9wbZAS2vEJECYR0Txzt+KpfXf4w==",
+      "type": "package",
+      "path": "npgsql.entityframeworkcore.postgresql/11.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net11.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll",
+        "lib/net11.0/Npgsql.EntityFrameworkCore.PostgreSQL.xml",
+        "npgsql.entityframeworkcore.postgresql.11.0.0.nupkg.sha512",
+        "npgsql.entityframeworkcore.postgresql.nuspec",
+        "postgresql.png"
+      ]
+    },
     "CETYS.LabInventory.Application/1.0.0": {
       "type": "project",
       "path": "../CETYS.LabInventory.Application/CETYS.LabInventory.Application.csproj",
       "msbuildProject": "../CETYS.LabInventory.Application/CETYS.LabInventory.Application.csproj"
+    },
+    "CETYS.LabInventory.Domain/1.0.0": {
+      "type": "project",
+      "path": "../CETYS.LabInventory.Domain/CETYS.LabInventory.Domain.csproj",
+      "msbuildProject": "../CETYS.LabInventory.Domain/CETYS.LabInventory.Domain.csproj"
+    },
+    "CETYS.LabInventory.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../CETYS.LabInventory.Infrastructure/CETYS.LabInventory.Infrastructure.csproj",
+      "msbuildProject": "../CETYS.LabInventory.Infrastructure/CETYS.LabInventory.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net11.0": [
       "CETYS.LabInventory.Application >= 1.0.0",
+      "CETYS.LabInventory.Domain >= 1.0.0",
+      "CETYS.LabInventory.Infrastructure >= 1.0.0",
       "Microsoft.AspNetCore.OpenApi >= 11.0.1",
       "Microsoft.VisualStudio.Azure.Containers.Tools.Targets >= 1.24.2-preview.1"
     ]
@@ -221,6 +434,12 @@
           "projectReferences": {
             "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Application\\CETYS.LabInventory.Application.csproj": {
               "projectPath": "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Application\\CETYS.LabInventory.Application.csproj"
+            },
+            "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Domain\\CETYS.LabInventory.Domain.csproj": {
+              "projectPath": "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Domain\\CETYS.LabInventory.Domain.csproj"
+            },
+            "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Infrastructure\\CETYS.LabInventory.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Infrastructure\\CETYS.LabInventory.Infrastructure.csproj"
             }
           }
         }

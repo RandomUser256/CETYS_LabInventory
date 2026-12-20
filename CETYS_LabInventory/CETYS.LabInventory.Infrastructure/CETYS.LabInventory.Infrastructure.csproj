@@ -18,4 +18,9 @@
     <Folder Include="Repositories\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CETYS.LabInventory.Application\CETYS.LabInventory.Application.csproj" />
+    <ProjectReference Include="..\CETYS.LabInventory.Domain\CETYS.LabInventory.Domain.csproj" />
+  </ItemGroup>
+
 </Project>

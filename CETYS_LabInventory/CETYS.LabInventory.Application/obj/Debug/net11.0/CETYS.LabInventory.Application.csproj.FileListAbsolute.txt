@@ -1,0 +1,13 @@
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\bin\Debug\net11.0\CETYS.LabInventory.Application.deps.json
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\bin\Debug\net11.0\CETYS.LabInventory.Application.dll
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\bin\Debug\net11.0\CETYS.LabInventory.Application.pdb
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\CETYS.LabInventory.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\CETYS.LabInventory.Application.AssemblyInfoInputs.cache
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\CETYS.LabInventory.Application.AssemblyInfo.cs
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\CETYS.LabInventory.Application.csproj.CoreCompileInputs.cache
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\CETYS.LabInventory.Application.sourcelink.json
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\CETYS.LabInventory.Application.dll
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\refint\CETYS.LabInventory.Application.dll
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\CETYS.LabInventory.Application.pdb
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\ref\CETYS.LabInventory.Application.dll
+C:\Users\maxim\OneDrive\Documents\GitHub\CETYS_LabInventory\CETYS_LabInventory\CETYS.LabInventory.Application\obj\Debug\net11.0\CETYS.La.EA5B04BB.Up2Date

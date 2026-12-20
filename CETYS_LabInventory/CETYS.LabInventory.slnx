@@ -1,8 +1,11 @@
 <Solution>
   <Project Path="CETYS.LabInventory.Application/CETYS.LabInventory.Application.csproj" />
+  <Project Path="CETYS.LabInventory.Domain/CETYS.LabInventory.Domain.csproj" Id="79ce7d89-a57f-4539-9b50-b1b8b170c9a4" />
   <Project Path="CETYS.LabInventory.Infrastructure/CETYS.LabInventory.Infrastructure.csproj" />
-  <Project Path="CETYS.LabInventory.Jobs/CETYS.LabInventory.Jobs.csproj" />
-  <Project Path="CETYS.LabInventory.Tests/CETYS.LabInventory.Tests.csproj" />
+  <Project Path="CETYS.LabInventory.Jobs/CETYS.LabInventory.Jobs.csproj" Id="25e666d4-25b8-47da-93e0-7d92155812eb" />
+  <Project Path="CETYS.LabInventory.Tests.Architecture/CETYS.LabInventory.Tests.Architecture.csproj" Id="affc24e9-b22e-415c-afea-ee889202b919" />
+  <Project Path="CETYS.LabInventory.Tests.Integration/CETYS.LabInventory.Tests.Integration.csproj" Id="8274ef5b-6be7-4234-a845-37034a89a462" />
+  <Project Path="CETYS.LabInventory.Tests.Unit/CETYS.LabInventory.Tests.Unit.csproj" Id="b91e8c0c-23ed-4834-8161-7d4704677886" />
   <Project Path="CETYS.LabInventory.Worker/CETYS.LabInventory.Worker.csproj" />
   <Project Path="LabInventory.API/CETYS.LabInventory.API.csproj" />
 </Solution>

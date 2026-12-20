@@ -13,4 +13,8 @@
     <Folder Include="Services\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CETYS.LabInventory.Domain\CETYS.LabInventory.Domain.csproj" />
+  </ItemGroup>
+
 </Project>

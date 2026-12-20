@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CETYS.LabInventory.Worker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc5d292c1e9ef99c003d1959019c66f36fee4f5a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a538bbd6724ed8ed5f2e5f79ce54fde56a10823")]
 [assembly: System.Reflection.AssemblyProductAttribute("CETYS.LabInventory.Worker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CETYS.LabInventory.Worker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

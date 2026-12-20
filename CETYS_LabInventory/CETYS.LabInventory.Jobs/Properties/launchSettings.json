@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CETYS.LabInventory.Jobs": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

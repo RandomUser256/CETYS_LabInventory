@@ -1,11 +1,30 @@
 {
   "version": 4,
   "targets": {
-    "net11.0": {}
+    "net11.0": {
+      "CETYS.LabInventory.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "compile": {
+          "bin/placeholder/CETYS.LabInventory.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CETYS.LabInventory.Domain.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "CETYS.LabInventory.Domain/1.0.0": {
+      "type": "project",
+      "path": "../CETYS.LabInventory.Domain/CETYS.LabInventory.Domain.csproj",
+      "msbuildProject": "../CETYS.LabInventory.Domain/CETYS.LabInventory.Domain.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net11.0": []
+    "net11.0": [
+      "CETYS.LabInventory.Domain >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\maxim\\.nuget\\packages\\": {},
@@ -39,7 +58,11 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Domain\\CETYS.LabInventory.Domain.csproj": {
+              "projectPath": "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Domain\\CETYS.LabInventory.Domain.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
