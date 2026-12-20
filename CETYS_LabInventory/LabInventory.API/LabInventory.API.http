@@ -1,0 +1,11 @@
+@LabInventory.API_HostAddress = http://localhost:5037
+
+GET {{LabInventory.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{LabInventory.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

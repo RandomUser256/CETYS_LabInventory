@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "FFOENBletac=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\maxim\\OneDrive\\Documents\\GitHub\\CETYS_LabInventory\\CETYS_LabInventory\\CETYS.LabInventory.Jobs\\CETYS.LabInventory.Jobs.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.entityframeworkcore\\11.0.0\\microsoft.entityframeworkcore.11.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\11.0.0\\microsoft.entityframeworkcore.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\11.0.0\\microsoft.entityframeworkcore.analyzers.11.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\11.0.0\\microsoft.entityframeworkcore.relational.11.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.extensions.caching.memory\\11.0.0\\microsoft.extensions.caching.memory.11.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0\\microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\microsoft.extensions.logging\\11.0.0\\microsoft.extensions.logging.11.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512",
+    "C:\\Users\\maxim\\.nuget\\packages\\npgsql.entityframeworkcore.postgresql\\11.0.0\\npgsql.entityframeworkcore.postgresql.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

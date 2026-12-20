@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <SolutionRootNamespace>MyApp</SolutionRootNamespace>
+
+    <!-- Prefix the root namespace unless the project name already has it -->
+    <RootNamespace Condition="!$(MSBuildProjectName.StartsWith('$(SolutionRootNamespace).'))">$(SolutionRootNamespace).$(MSBuildProjectName)</RootNamespace>
+  </PropertyGroup>
+</Project>
