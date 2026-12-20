@@ -14,7 +14,10 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseHttpsRedirection();
+if (!builder.Configuration.GetValue<bool>("ReverseProxy:HandlesHttps"))
+{
+    app.UseHttpsRedirection();
+}
 
 app.UseAuthorization();
 

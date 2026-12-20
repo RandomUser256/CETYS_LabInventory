@@ -1,0 +1,5 @@
+/.env
+/caddy-root.crt
+**/.vs/
+**/bin/
+**/obj/
